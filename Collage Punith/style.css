@@ -1,0 +1,170 @@
+:root{
+--bg:#05000a;
+--card:#140022;
+--border:#2b0040;
+--text:#ffffff;
+--neon:#b84cff;
+}
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Segoe UI,Arial;
+}
+
+body{
+background:radial-gradient(circle at top,#140022,#05000a);
+color:var(--text);
+}
+
+/* NAVBAR */
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:16px 30px;
+border-bottom:1px solid var(--border);
+}
+
+.logo{
+color:var(--neon);
+letter-spacing:2px;
+}
+
+/* 🔥 NAV FIX */
+nav{
+display:flex;
+gap:20px;
+}
+
+nav a{
+color:#ffffff;
+text-decoration:none;     /* ❌ remove underline */
+font-weight:500;
+opacity:0.9;
+}
+
+nav a:hover{
+color:var(--neon);
+text-shadow:0 0 8px var(--neon);
+opacity:1;
+}
+
+/* HERO */
+.hero-slider{
+height:394px;
+position:relative;
+overflow:hidden;
+}
+
+.slide{
+position:absolute;
+inset:0;
+background-size:cover;
+background-position:center;
+opacity:0;
+transition:1s;
+display:flex;
+align-items:center;
+padding-left:60px;
+}
+
+.slide.active{opacity:1;}
+
+.slide-text{
+font-size:48px;
+font-weight:700;
+text-shadow:0 0 15px var(--neon);
+}
+
+/* CATEGORY */
+.categories{
+text-align:center;
+padding:20px;
+}
+
+.categories button{
+background:#140022;
+color:white;
+border:1px solid var(--neon);
+padding:8px 18px;
+margin:6px;
+border-radius:6px;
+cursor:pointer;
+box-shadow:0 0 8px rgba(184,76,255,0.4);
+}
+
+/* PRODUCTS */
+.products{
+display:flex;
+justify-content:center;
+padding:40px;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+gap:25px;
+max-width:1200px;
+width:100%;
+align-items:start;
+}
+
+.product-card{
+background:linear-gradient(180deg,#140022,#0b0014);
+border:1px solid var(--border);
+border-radius:12px;
+padding:14px;
+display:flex;
+flex-direction:column;
+gap:8px;
+max-width:320px;
+margin:auto;
+}
+
+.product-img{
+aspect-ratio:400/508;
+overflow:hidden;
+border-radius:8px;
+}
+
+.product-img img{
+width:100%;
+height:100%;
+object-fit:cover;
+display:block;
+}
+
+/* ⭐ RATING UI */
+.rating{
+color:#FFD700;
+font-size:14px;
+letter-spacing:2px;
+}
+
+.price{
+opacity:0.9;
+}
+
+.product-card button{
+margin-top:auto;
+padding:10px;
+background:#140022;
+color:white;
+border:1px solid var(--neon);
+border-radius:6px;
+cursor:pointer;
+box-shadow:0 0 10px rgba(184,76,255,0.4);
+}
+
+/* CART */
+.cart-popup{
+position:fixed;
+right:20px;
+bottom:20px;
+background:#0d0018;
+border:1px solid var(--neon);
+padding:16px;
+display:none;
+}
